@@ -1,0 +1,2 @@
+Playground mode is the newest feature in GlobalQuake, It's like the ordinary, except that you can create earthquakes or stations.
+This was added on V. 0.10.2
