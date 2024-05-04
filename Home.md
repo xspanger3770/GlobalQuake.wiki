@@ -21,7 +21,7 @@ Requirements
 Minimum recommended specs for handling ~1000 stations include 4 GB RAM, 6 CPU cores, and a 5 Mbps internet connection. Beginning with version 0.11.0, merely 2 GB RAM suffices for managing 5000 stations. Adjust the number of monitored stations accordingly to ensure smooth operation and avoid excessive resource consumption.
 Usage
 
-Follow the tutorial guides in [Tutorials](https://github.com/xspanger3770/GlobalQuake/tree/main/tutorials) for installation assistance. Explore the app's functions once properly configured. Enjoy the official [livestream](https://www.youtube.com/channel/UCZmcd4cQ2H_ELWAuUdOMgRQ/live) on YouTube.
+Follow the tutorial guides in [Tutorials](https://github.com/xspanger3770/GlobalQuake/wiki/Downloads-And-Installation) for installation assistance. Explore the app's functions once properly configured. Enjoy the official [livestream](https://www.youtube.com/channel/UCZmcd4cQ2H_ELWAuUdOMgRQ/live) on YouTube.
 Licenses
 
 GlobalQuake falls under the MIT License. Additional licenses govern incorporated sound effects. Review individual license documents linked in the original ReadMe file to abide by all applicable rules when reusing or distributing the project.
