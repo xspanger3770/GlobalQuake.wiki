@@ -124,7 +124,10 @@ In Windows you can run it by simply double clicking the jar file, or in a Linux 
 > [!NOTE]<br>
 > You can add `-Xms8G -Xmx8G` parameters to specify the maximum amount of ram in gigabytes, replacing "8" with your own number.
 > Experimental: You can also improve your FPS by adding the parameter `-Dsun.java2d.opengl=True`.
-> Important note: If you are using the ".jar" file on Windows, you have to "Unblock" it. (GitHub issue #279), to do that do the following, navigate to the file, right-click it, select Properties, check the "Unblock" checkbox under the General tab, then click Apply and OK to save the changes.
+
+> [!IMPORTANT] 
+> If you are using the ".jar" file on Windows, you have to "Unblock" it. (GitHub issue #279), to do that do the following, navigate to the file, right-click it, select Properties, check the "Unblock" checkbox under the General tab, then click Apply and OK to save the changes.
+
 
 For example the full teminal or command line to start GlobalQuake (assuming you have already navigated to the appropriate folder) should look something like this:
 
