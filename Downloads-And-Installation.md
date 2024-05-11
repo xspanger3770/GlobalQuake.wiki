@@ -132,7 +132,7 @@ In Windows you can run it by simply double clicking the jar file, or in a Linux 
 For example the full teminal or command line to start GlobalQuake (assuming you have already navigated to the appropriate folder) should look something like this:
 
 > [!TIP]
-> This Won't Work with a shortcut (on windows)
+> This won't work as a shortcut [if your using a jar file] on windows.
 
 \
 *Simple*\
@@ -144,4 +144,4 @@ or\
 > [!NOTE]
 > ONLY work with the Minimum RAM needed as you can stall the system and cause a ton of complications by setting the `-Xms_G` and `-Xmx_G` numbers too high.\
 > for instance if you have 8GB of RAM in you system the OS needs a minimum of 50% to work so the `-Xms_G` and `-Xmx_G` should not be higher than 4.\
-> **Examples** `-Xms4G -Xmx4G` would be ok to run GlobalQuake Locally with a total of 8GB of ram.
+> **Examples** `-Xms4G -Xmx4G` would be ideal to run GlobalQuake Locally with a total of 8GB of ram.
