@@ -4,7 +4,8 @@ Welcome to the GlobalQuake Wiki Home Page
 ## Overview
 
 GlobalQuake is an experimental Java application designed to display worldwide earthquakes in near real-time. Select seismic stations and view detected earthquakes on an interactive 3D globe, complete with estimated magnitudes. Note that the app remains experimental and may produce erroneous results. Always observe legal restrictions regarding alarm sounds played in public spaces.
-Key Features
+
+## Key Features
 
 ### Strengths:
 
