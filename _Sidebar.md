@@ -1,4 +1,1 @@
-# TEST
-## TEST
-### TEST
-#### TEST
+[How To Install](https://github.com/xspanger3770/GlobalQuake/wiki/Downloads-And-Installation)
