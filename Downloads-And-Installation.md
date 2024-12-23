@@ -275,4 +275,4 @@ Add memory and performance parameters when launching:
 ```bash
 java -jar -Xms4G -Xmx4G -Dsun.java2d.opengl=true GlobalQuake_x.x.x.jar
 ```
-> **Tip**: Adjust memory (`-Xms` and `-Xmx`) as per your system's RAM, ensuring enough remains for the OS.
+> **Tip**: Adjust memory (`-Xms` and `-Xmx`) as per your system's RAM, ensuring enough remains for the 
