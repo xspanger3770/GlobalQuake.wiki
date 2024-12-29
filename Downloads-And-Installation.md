@@ -18,10 +18,10 @@
 
 ### Download
 <a name="java-download"></a>
-Download Java 17 from the official Oracle site:
-- [Windows](https://www.oracle.com/java/technologies/downloads/#jdk17-windows)
-- [Linux](https://www.oracle.com/java/technologies/downloads/#jdk17-linux)
-- [MacOS](https://www.oracle.com/java/technologies/downloads/#jdk17-mac)
+Download Java 21 from the official Oracle site:
+- [Windows](https://www.oracle.com/java/technologies/downloads/#jdk21-windows)
+- [Linux](https://www.oracle.com/java/technologies/downloads/#jdk21-linux)
+- [MacOS](https://www.oracle.com/java/technologies/downloads/#jdk21-mac)
 
 #### Windows
 <a name="java-download-windows"></a>
@@ -67,7 +67,7 @@ Download the **x64 DMG Installer**.
 1. Open the terminal.
 2. Run:
    ```bash
-   sudo rpm -i https://download.oracle.com/java/17/latest/jdk-17_linux-x64_bin.rpm
+   sudo rpm -i https://download.oracle.com/java/21/latest/jdk-21_linux-x64_bin.rpm
    ```
 3. Verify installation:
    ```bash
